@@ -1,0 +1,12 @@
+{
+  "name": "studio-pack-sources",
+  "private": true,
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "@arke-studio/extension-sdk": "file:arke-studio-extension-sdk-0.1.0.tgz"
+  }
+}
